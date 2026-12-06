@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= cv.nimi %> <%= cv.perekonnanimi %> - CV</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="https://kit.fontawesome.com/0f66dd8089.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="profile-image">
+        <img src="/images/profile.jpg" alt="<%= cv.nimi %> <%= cv.perekonnanimi %>">
+      </div>
+      <div class="profile-info">
+        <h1><%= cv.nimi %> <%= cv.perekonnanimi %></h1>
+        <p class="subtitle"><%= cv.ametinimetus %></p>
+        <p class="bio"><%= cv.bio %></p>
+        <p class="bio"><strong>Vanus:</strong> <%= cv.vanus %></p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="section">
+        <h2 class="main-title">Haridus</h2>
+        <% cv.haridus.forEach(h => { %>
+          <div class="timeline-item">
+            <span class="dates"><%= h.aastad %></span>
+            <div class="details">
+              <strong><%= h.kool %></strong>
+              <p><%= h.eriala %></p>
+            </div>
+          </div>
+        <% }) %>
+      </section>
+
+      <section class="section">
+        <h2 class="main-title">Töökogemus</h2>
+        <% cv.tookogemus.forEach(t => { %>
+          <div class="timeline-item">
+            <span class="dates"><%= t.aastad %></span>
+            <div class="details">
+              <strong><%= t.roll %></strong>
+              <p class="company"><%= t.ettevote %></p>
+              <ul class="bullet-list">
+                <% t.ulesanded.forEach(u => { %>
+                  <li><%= u %></li>
+                <% }) %>
+              </ul>
+            </div>
+          </div>
+        <% }) %>
+      </section>
+
+      <section class="section">
+        <h2 class="main-title">Kompetentsid</h2>
+        <p><%= cv.oskused.join(', ') %></p>
+      </section>
+
+      <section class="section">
+        <h2 class="main-title">Keeled</h2>
+        <p><%= cv.keeled %></p>
+      </section>
+
+      <section class="section contact">
+        <h2 class="main-title">Kontakt</h2>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:<%= cv.email %>"><%= cv.email %></a>
+          </li>
+          <li>
+            <i class="fa-brands fa-facebook"></i>
+            <span><%= cv.facebook %></span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="copyright">
+        <span>©2026 <%= cv.nimi %> <%= cv.perekonnanimi %></span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

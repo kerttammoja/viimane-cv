@@ -1,0 +1,19 @@
+{
+  "nimi": "Mark",
+  "perekonnanimi": "Tamm",
+  "vanus": 22,
+  "ametinimetus": "Junior Web Designer",
+  "bio": "Olen motiveeritud ja loov noor, kellele pakuvad huvi veebidisain ja tehnoloogia. Mulle meeldib õppida uusi oskusi ning luua lihtsaid ja kasutajasõbralikke veebilahendusi. Soovin end arendada disaini ja veebiarenduse valdkonnas.",
+  "email": "mark.tamm@example.com",
+  "facebook": "Mark Tamm",
+  "haridus": [
+    { "aastad": "2021-2024", "kool": "Tallinna Tehnikakõrgkool", "eriala": "Multimeedia ja veebitehnoloogia" },
+    { "aastad": "2018-2021", "kool": "Tallinna Gümnaasium", "eriala": "Keskharidus" }
+  ],
+  "tookogemus": [
+    { "aastad": "2025–2026", "roll": "Junior Web Designer", "ettevote": "Creative Studio OÜ", "ulesanded": ["Wireframe'id", "Figma", "Veebidisain"] },
+    { "aastad": "2024–2025", "roll": "Praktikant", "ettevote": "DesignLab", "ulesanded": ["Visuaalid", "UX analüüs"] }
+  ],
+  "oskused": ["Figma", "HTML", "CSS", "UI/UX", "Photoshop", "Canva", "Responsive Design"],
+  "keeled": "Eesti keel - emakeel, Inglise keel - C1, Soome keel - B1"
+}
